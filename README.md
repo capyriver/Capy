@@ -6,17 +6,21 @@
 </p>
 
 <p align="center">
-  <a href="https://capyriver.pages.dev/">Website</a> ·
-  <a href="https://github.com/capyriver/NORA-CapyRiver">NORA</a> ·
-  <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Apps</a>
+  <a href="https://github.com/capyriver">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://t.me/CapyRiver">Telegram</a>
+  &nbsp;·&nbsp;
+  <a href="https://capyriver.pages.dev/">Website</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Downloads</a>
 </p>
 
 <p align="center">
-  <a href="#en">English</a> · <a href="#ru">Русский</a> · <a href="#zh">中文</a> · <a href="#kk">Қазақша</a>
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=16&duration=3000&pause=1000&color=C97752&center=true&vCenter=true&width=720&height=42&lines=Ideas+turn+into+working+software;Local+AI+for+everyday+devices;Learning%2C+building%2C+sharing" alt="Animated: Ideas turn into working software — Local AI for everyday devices — Learning, building, sharing" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=16&duration=3000&pause=1000&color=C97752&center=true&vCenter=true&width=720&height=42&lines=Ideas+turn+into+working+software;Local+AI+for+everyday+devices;Learning%2C+building%2C+sharing" alt="Animated lines: Ideas turn into working software — Local AI for everyday devices — Learning, building, sharing" />
+  <a href="#en">English</a> &nbsp;·&nbsp; <a href="#ru">Русский</a> &nbsp;·&nbsp; <a href="#zh">中文</a> &nbsp;·&nbsp; <a href="#kk">Қазақша</a>
 </p>
 
 ---
