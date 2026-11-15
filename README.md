@@ -1,19 +1,22 @@
 <h1 align="center">CapyRiver</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=17&duration=3200&pause=1100&color=C97752&center=true&vCenter=true&width=720&height=46&lines=Local+AI+for+everyday+devices;Building+CapyRiver+and+NORA;Learning+in+open+source" alt="Local AI for everyday devices — building CapyRiver and NORA — learning in open source" />
+  <strong>Local AI · Practical tools · Open source</strong><br />
+  Building useful AI software for everyday devices.
 </p>
 
 <p align="center">
-  <a href="#en">EN</a>&nbsp; · &nbsp;<a href="#ru">RU</a>&nbsp; · &nbsp;<a href="#zh">中文</a>&nbsp; · &nbsp;<a href="#kk">ҚАЗ</a>
+  <a href="https://capyriver.pages.dev/">Website</a> ·
+  <a href="https://github.com/capyriver/NORA-CapyRiver">NORA</a> ·
+  <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Apps</a>
 </p>
 
 <p align="center">
-  <a href="https://capyriver.pages.dev/">Website</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/capyriver/NORA-CapyRiver">NORA</a>
-  &nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Downloads</a>
+  <a href="#en">English</a> · <a href="#ru">Русский</a> · <a href="#zh">中文</a> · <a href="#kk">Қазақша</a>
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=16&duration=3000&pause=1000&color=C97752&center=true&vCenter=true&width=720&height=42&lines=Ideas+turn+into+working+software;Local+AI+for+everyday+devices;Learning%2C+building%2C+sharing" alt="Animated lines: Ideas turn into working software — Local AI for everyday devices — Learning, building, sharing" />
 </p>
 
 ---
