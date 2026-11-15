@@ -94,9 +94,5 @@ I build practical AI software for the devices people already have. My work focus
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A4F31,55:211B19,100:0B0D10&height=110&section=footer&animation=fadeIn" alt="" width="100%" />
-</p>
-
-<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A4F31,55:211B19,100:0B0D10&height=100&section=footer&animation=fadeIn" alt="" width="100%" />
 </p>
