@@ -1,29 +1,41 @@
-# CapyRiver
+<div align="center">
 
-I build practical AI software for everyday devices, with a focus on local inference, useful developer tools, and honest engineering.
+  <h1>CapyRiver</h1>
+  <p><strong>Practical AI for everyday devices.</strong><br />
+  Local inference · useful tools · measured engineering</p>
+  <p>
+    <a href="https://capyriver.pages.dev/">Website</a> ·
+    <a href="https://github.com/capyriver/NORA-CapyRiver">NORA</a> ·
+    <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Downloads</a>
+</p>
+</div>
 
-**Focus:** local AI · Windows and Android apps · model integration · Python · C#/.NET · MCP
+---
+
+## About
+
+I build AI software that can run on the devices people already have. My projects explore local models, practical desktop and mobile workflows, and clear reporting of performance and hardware limits.
 
 ## Projects
 
-- **[CapyRiver](https://capyriver.pages.dev/)** — local AI for Android and PC. [Downloads](https://github.com/capyriver/CapyRiver-Downloads/releases)
-- **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** — a Windows workspace for local AI models, chats, files, projects, and optional MCP tools.
+| Project | What it is |
+| --- | --- |
+| **[CapyRiver](https://capyriver.pages.dev/)** | Local AI for Android and PC. [Get the apps](https://github.com/capyriver/CapyRiver-Downloads/releases). |
+| **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** | A Windows AI workspace for models, chats, files, projects, and optional MCP tools. |
 
-## How I work
+## Engineering approach
 
-I try to make model provenance, hardware requirements, and limitations clear. I value reproducible checks, measured results, and tools that are understandable to the people using them.
+I aim to make model provenance, hardware requirements, and limitations clear. I value reproducible checks, measured results, and tools that are understandable to the people using them.
 
 ---
 
 ## Русский
 
-Создаю прикладные ИИ-программы для обычных устройств. В основном занимаюсь локальным запуском моделей, инструментами для разработчиков и интеграцией ИИ в настольные и мобильные приложения.
-
-**Направления:** локальный ИИ · Windows и Android · интеграция моделей · Python · C#/.NET · MCP
+Создаю прикладные ИИ-программы для устройств, которые уже есть у пользователей. Интересуюсь локальным запуском моделей, настольными и мобильными инструментами, а также честными измерениями производительности и требований к оборудованию.
 
 ### Проекты
 
-- **[CapyRiver](https://capyriver.pages.dev/)** — локальный ИИ для Android и ПК. [Загрузки](https://github.com/capyriver/CapyRiver-Downloads/releases)
-- **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** — рабочее пространство для Windows с локальными моделями, чатами, файлами, проектами и дополнительными MCP-инструментами.
+- **[CapyRiver](https://capyriver.pages.dev/)** — локальный ИИ для Android и ПК. [Скачать приложения](https://github.com/capyriver/CapyRiver-Downloads/releases).
+- **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** — рабочее пространство для Windows: модели, чаты, файлы, проекты и дополнительные MCP-инструменты.
 
-В работе стараюсь ясно описывать происхождение моделей, требования к оборудованию и ограничения. Ценю воспроизводимые проверки, измеряемые результаты и понятные инструменты.
+Стараюсь ясно описывать происхождение моделей, требования к оборудованию и ограничения, опираясь на воспроизводимые проверки и измеряемые результаты.
