@@ -20,6 +20,12 @@
 </p>
 
 <p align="center">
+  <strong>Featured projects</strong><br />
+  <a href="https://capyriver.pages.dev/">CapyRiver · local AI</a> &nbsp;·&nbsp;
+  <a href="https://github.com/capyriver/NORA-CapyRiver">NORA · Windows AI workspace</a>
+</p>
+
+<p align="center">
   <a href="#en">English</a> &nbsp;·&nbsp; <a href="#ru">Русский</a> &nbsp;·&nbsp; <a href="#zh">中文</a> &nbsp;·&nbsp; <a href="#kk">Қазақша</a>
 </p>
 
