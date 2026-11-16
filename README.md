@@ -13,6 +13,8 @@
   <a href="https://capyriver.pages.dev/">Website</a>
   &nbsp;·&nbsp;
   <a href="https://github.com/capyriver/CapyRiver-Downloads/releases">Downloads</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/miron-s-63007144a/">LinkedIn</a>
 </p>
 
 <p align="center">
