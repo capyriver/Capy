@@ -24,7 +24,7 @@
 <p align="center">
   <strong>Featured projects</strong><br />
   <a href="https://capyriver.pages.dev/">CapyRiver · local AI</a> &nbsp;·&nbsp;
-  <a href="https://github.com/capyriver/NORA-CapyRiver">NORA · Windows AI workspace</a>
+  <a href="https://github.com/capyriver/CapyChat.ai">CapyChat.ai · local AI chat for Windows</a>
 </p>
 
 <p align="center">
@@ -43,7 +43,7 @@ I build practical AI software for the devices people already have. My work focus
 | Project | Focus |
 | --- | --- |
 | **[CapyRiver](https://capyriver.pages.dev/)** | Local AI for Android and PC. Find builds on the [downloads page](https://github.com/capyriver/CapyRiver-Downloads/releases). |
-| **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** | A Windows AI workspace for local models, chats, files, projects, and optional MCP tools. |
+| **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | A Windows AI workspace for local models, chats, files, projects, and optional MCP tools. |
 
 ---
 
@@ -57,7 +57,7 @@ I build practical AI software for the devices people already have. My work focus
 | Проект | Направление |
 | --- | --- |
 | **[CapyRiver](https://capyriver.pages.dev/)** | Локальный ИИ для Android и ПК. Сборки доступны на [странице загрузок](https://github.com/capyriver/CapyRiver-Downloads/releases). |
-| **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** | Рабочее пространство для Windows: локальные модели, чаты, файлы, проекты и дополнительные MCP-инструменты. |
+| **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Рабочее пространство для Windows: локальные модели, чаты, файлы, проекты и дополнительные MCP-инструменты. |
 
 В работе стараюсь ясно показывать происхождение моделей, ограничения и требования к оборудованию, подтверждая выводы воспроизводимыми проверками и измерениями.
 
@@ -73,7 +73,7 @@ I build practical AI software for the devices people already have. My work focus
 | 项目 | 方向 |
 | --- | --- |
 | **[CapyRiver](https://capyriver.pages.dev/)** | 面向 Android 和 PC 的本地 AI。可在[下载页面](https://github.com/capyriver/CapyRiver-Downloads/releases)获取版本。 |
-| **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** | Windows AI 工作空间，整合本地模型、对话、文件、项目和可选 MCP 工具。 |
+| **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Windows AI 工作空间，整合本地模型、对话、文件、项目和可选 MCP 工具。 |
 
 我重视模型来源、硬件要求和限制的透明说明，并尽量用可复现的检查和实测数据支撑结论。
 
@@ -89,7 +89,7 @@ I build practical AI software for the devices people already have. My work focus
 | Жоба | Бағыты |
 | --- | --- |
 | **[CapyRiver](https://capyriver.pages.dev/)** | Android пен компьютерге арналған жергілікті AI. Нұсқаларды [жүктеу бетінен](https://github.com/capyriver/CapyRiver-Downloads/releases) алуға болады. |
-| **[NORA — CapyRiver Edition](https://github.com/capyriver/NORA-CapyRiver)** | Windows жүйесіне арналған AI жұмыс кеңістігі: жергілікті модельдер, чаттар, файлдар, жобалар және қосымша MCP құралдары. |
+| **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Windows жүйесіне арналған AI жұмыс кеңістігі: жергілікті модельдер, чаттар, файлдар, жобалар және қосымша MCP құралдары. |
 
 Модельдердің қайдан алынғанын, шектеулерін және жабдық талаптарын ашық көрсетуге тырысамын. Қорытындыларды қайталанатын тексерулер мен нақты өлшемдерге сүйеніп жасаймын.
 
