@@ -16,7 +16,7 @@
   &nbsp;·&nbsp;
   <a href="https://capyriver.pages.dev/"><img src="https://raw.githubusercontent.com/Feruum/SoupTask/main/assets/readme/soup-icons/soup-open.png" width="22" height="22" alt="" /> Website</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/capyriver/CapyRiver-Downloads/releases"><img src="https://raw.githubusercontent.com/Feruum/SoupTask/main/assets/readme/soup-icons/soup-start.png" width="22" height="22" alt="" /> Downloads</a>
+  <a href="https://github.com/capyriver/CapyRiver.ai/releases"><img src="https://raw.githubusercontent.com/Feruum/SoupTask/main/assets/readme/soup-icons/soup-start.png" width="22" height="22" alt="" /> Downloads</a>
   &nbsp;·&nbsp;
   <a href="https://www.reddit.com/user/CapyRiver/">Reddit</a>
 </p>
@@ -49,7 +49,7 @@
 
 **What it does:** This is a portfolio, not an installer. Pick a repo based on what you want to do.
 
-**Quick start:** For Windows chat and local models, start in [CapyChat.ai](https://github.com/capyriver/CapyChat.ai). For CapyRiver Windows or Android builds, use [Releases](https://github.com/capyriver/CapyRiver-Downloads/releases).
+**Quick start:** For Windows chat and local models, start in [CapyChat.ai](https://github.com/capyriver/CapyChat.ai). For CapyRiver Windows or Android builds, use [Releases](https://github.com/capyriver/CapyRiver.ai/releases).
 
 **Try it:** If you already have an MCP client, use [CapyBrowser](https://github.com/capyriver/CapyBrowser#quick-start) to connect your browser. Try a read-only task, like opening Python’s official docs.
 
@@ -61,7 +61,7 @@ I build practical AI software for the devices people already have. My work focus
 
 | Project | Focus |
 | --- | --- |
-| **[CapyRiver](https://capyriver.pages.dev/)** | Local AI for Android and PC. Find builds on the [downloads page](https://github.com/capyriver/CapyRiver-Downloads/releases). |
+| **[CapyRiver](https://capyriver.pages.dev/)** | Local AI for Android and PC. Find builds on the [downloads page](https://github.com/capyriver/CapyRiver.ai/releases). |
 | **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | A Windows AI workspace for local models, chats, files, projects, and optional MCP tools. |
 | **[Soup](https://github.com/MakazhanAlpamys/Soup)** | Open-source contributions around training, benchmarking, memory estimates, and Hugging Face Spaces. |
 
@@ -87,7 +87,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **Что это:** Это портфолио, а не установщик. Выбери репозиторий по задаче.
 
-**Быстрый старт:** Для локального чата на Windows начни с [CapyChat.ai](https://github.com/capyriver/CapyChat.ai). Если нужна сборка самого CapyRiver для Windows или Android, открой [релизы](https://github.com/capyriver/CapyRiver-Downloads/releases).
+**Быстрый старт:** Для локального чата на Windows начни с [CapyChat.ai](https://github.com/capyriver/CapyChat.ai). Если нужна сборка самого CapyRiver для Windows или Android, открой [релизы](https://github.com/capyriver/CapyRiver.ai/releases).
 
 **На практике:** Уже есть MCP-клиент? Подключи браузер через [CapyBrowser](https://github.com/capyriver/CapyBrowser#quick-start) и попроси открыть официальную документацию Python.
 
@@ -99,7 +99,7 @@ I build practical AI software for the devices people already have. My work focus
 
 | Проект | Направление |
 | --- | --- |
-| **[CapyRiver](https://capyriver.pages.dev/)** | Локальный ИИ для Android и ПК. Сборки доступны на [странице загрузок](https://github.com/capyriver/CapyRiver-Downloads/releases). |
+| **[CapyRiver](https://capyriver.pages.dev/)** | Локальный ИИ для Android и ПК. Сборки доступны на [странице загрузок](https://github.com/capyriver/CapyRiver.ai/releases). |
 | **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Рабочее пространство для Windows: локальные модели, чаты, файлы, проекты и дополнительные MCP-инструменты. |
 | **[Soup](https://github.com/MakazhanAlpamys/Soup)** | Вклад в открытый проект: обучение и оценка моделей, оценка памяти и интеграция с Hugging Face Spaces. |
 
@@ -121,7 +121,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **用途:** 这里是作品集，不是安装包。按你的需求选择仓库。
 
-**快速开始:** Windows 本地聊天请看 [CapyChat.ai](https://github.com/capyriver/CapyChat.ai)。需要 CapyRiver 的 Windows 或 Android 安装文件，请看[发布页](https://github.com/capyriver/CapyRiver-Downloads/releases)。
+**快速开始:** Windows 本地聊天请看 [CapyChat.ai](https://github.com/capyriver/CapyChat.ai)。需要 CapyRiver 的 Windows 或 Android 安装文件，请看[发布页](https://github.com/capyriver/CapyRiver.ai/releases)。
 
 **试试看:** 已有 MCP 客户端？通过 [CapyBrowser](https://github.com/capyriver/CapyBrowser#quick-start) 接入浏览器。先尝试打开 Python 官方文档之类的只读任务。
 
@@ -133,7 +133,7 @@ I build practical AI software for the devices people already have. My work focus
 
 | 项目 | 方向 |
 | --- | --- |
-| **[CapyRiver](https://capyriver.pages.dev/)** | 面向 Android 和 PC 的本地 AI。可在[下载页面](https://github.com/capyriver/CapyRiver-Downloads/releases)获取版本。 |
+| **[CapyRiver](https://capyriver.pages.dev/)** | 面向 Android 和 PC 的本地 AI。可在[下载页面](https://github.com/capyriver/CapyRiver.ai/releases)获取版本。 |
 | **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Windows AI 工作空间，整合本地模型、对话、文件、项目和可选 MCP 工具。 |
 | **[Soup](https://github.com/MakazhanAlpamys/Soup)** | 参与开源项目，涉及模型训练与评估、显存估算及 Hugging Face Spaces 集成。 |
 
@@ -155,7 +155,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **Не істейді:** Бұл орнатқыш емес, портфолио. Міндетіңізге сай репозиторийді таңдаңыз.
 
-**Жылдам бастау:** Windows-та жергілікті чат үшін [CapyChat.ai](https://github.com/capyriver/CapyChat.ai) жобасынан бастаңыз. CapyRiver-дің Windows не Android нұсқасын [шығарылымдар бетінен](https://github.com/capyriver/CapyRiver-Downloads/releases) алыңыз.
+**Жылдам бастау:** Windows-та жергілікті чат үшін [CapyChat.ai](https://github.com/capyriver/CapyChat.ai) жобасынан бастаңыз. CapyRiver-дің Windows не Android нұсқасын [шығарылымдар бетінен](https://github.com/capyriver/CapyRiver.ai/releases) алыңыз.
 
 **Мысал:** MCP клиентіңіз болса, [CapyBrowser](https://github.com/capyriver/CapyBrowser#quick-start) арқылы браузерді қосыңыз. Алдымен Python ресми құжаттамасын ашуды сұрап көріңіз.
 
@@ -167,7 +167,7 @@ I build practical AI software for the devices people already have. My work focus
 
 | Жоба | Бағыты |
 | --- | --- |
-| **[CapyRiver](https://capyriver.pages.dev/)** | Android пен компьютерге арналған жергілікті AI. Нұсқаларды [жүктеу бетінен](https://github.com/capyriver/CapyRiver-Downloads/releases) алуға болады. |
+| **[CapyRiver](https://capyriver.pages.dev/)** | Android пен компьютерге арналған жергілікті AI. Нұсқаларды [жүктеу бетінен](https://github.com/capyriver/CapyRiver.ai/releases) алуға болады. |
 | **[CapyChat.ai](https://github.com/capyriver/CapyChat.ai)** | Windows жүйесіне арналған AI жұмыс кеңістігі: жергілікті модельдер, чаттар, файлдар, жобалар және қосымша MCP құралдары. |
 | **[Soup](https://github.com/MakazhanAlpamys/Soup)** | Ашық жобаға үлес: модельдерді үйрету мен бағалау, жад шығынын есептеу және Hugging Face Spaces интеграциясы. |
 
