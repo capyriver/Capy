@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/readme-banner.svg" width="100%" alt="Capy project portfolio" />
-</p>
-
 <h1 align="center">CapyRiver</h1>
 
 <p align="center">
