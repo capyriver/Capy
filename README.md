@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="assets/readme-banner.svg" width="100%" alt="Capy project portfolio" />
-</p>
-
-<p align="center">
   <img src="https://raw.githubusercontent.com/Feruum/SoupTask/main/assets/soup-logo.svg" width="44" height="44" alt="Soup mark" />
 </p>
 
