@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/capy.gif" width="100%" alt="Capy — animated capybara at sunset" /></p>
+
 <h1 align="center">CapyRiver</h1>
 
 <p align="center">
