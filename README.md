@@ -18,13 +18,10 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=JetBrains%20Mono&weight=500&size=16&duration=3000&pause=1000&color=C97752&center=true&vCenter=true&width=720&height=42&lines=Ideas+turn+into+working+software;Local+AI+for+everyday+devices;Learning%2C+building%2C+sharing" alt="Animated: Ideas turn into working software — Local AI for everyday devices — Learning, building, sharing" />
-</p>
-
-<p align="center">
   <strong>Featured projects</strong><br />
   <a href="https://github.com/capyriver/CapyRiver">CapyRiver · local AI</a> &nbsp;·&nbsp;
-  <a href="https://github.com/capyriver/CapyChat">CapyChat · local AI chat for Windows</a>
+  <a href="https://github.com/capyriver/CapyChat">CapyChat · local AI chat for Windows</a> &nbsp;·&nbsp;
+  <a href="https://github.com/capyriver/CapyLab">CapyLab · browser tools for local AI</a>
 </p>
 
 <p align="center">
@@ -42,9 +39,7 @@
 
 **Quick start:** For Windows chat and local models, start in [CapyChat](https://github.com/capyriver/CapyChat). For CapyRiver Windows or Android builds, use [Releases](https://github.com/capyriver/CapyRiver/releases).
 
-**Try it:** If you already have an MCP client, use [CapyLab](https://github.com/capyriver/CapyLab#quick-start) to connect your browser. Try a read-only task, like opening Python’s official docs.
-
-**Good to know:** Compare benchmark numbers only with their hardware and run settings in view.
+**Try it:** Use [CapyLab](https://github.com/capyriver/CapyLab#quick-start) to connect a local model to a browser. Start with a read-only task, like opening Python’s official docs.
 
 I build practical AI software for the devices people already have. My work focuses on local inference, useful desktop and mobile workflows, and clear reporting of performance and hardware limits.
 
@@ -54,6 +49,7 @@ I build practical AI software for the devices people already have. My work focus
 | --- | --- |
 | **[CapyRiver](https://github.com/capyriver/CapyRiver)** | Local AI for Android and PC. Find builds on the [downloads page](https://github.com/capyriver/CapyRiver/releases). |
 | **[CapyChat](https://github.com/capyriver/CapyChat)** | A Windows AI workspace for local models, chats, files, projects, and optional MCP tools. |
+| **[CapyLab](https://github.com/capyriver/CapyLab)** | Browser automation for local models. |
 
 ---
 
@@ -66,9 +62,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **Быстрый старт:** Для локального чата на Windows начни с [CapyChat](https://github.com/capyriver/CapyChat). Если нужна сборка самого CapyRiver для Windows или Android, открой [релизы](https://github.com/capyriver/CapyRiver/releases).
 
-**На практике:** Уже есть MCP-клиент? Подключи браузер через [CapyLab](https://github.com/capyriver/CapyLab#quick-start) и попроси открыть официальную документацию Python.
-
-**Что важно:** У цифр бенчмарка всегда смотри оборудование и настройки запуска.
+**На практике:** Подключи браузер к локальной модели через [CapyLab](https://github.com/capyriver/CapyLab#quick-start). Для проверки попроси открыть официальную документацию Python.
 
 Создаю прикладные ИИ-программы для обычных устройств. Работаю над локальным запуском моделей, удобными сценариями для ПК и мобильных устройств, а также понятными измерениями производительности и требований к оборудованию.
 
@@ -78,6 +72,7 @@ I build practical AI software for the devices people already have. My work focus
 | --- | --- |
 | **[CapyRiver](https://github.com/capyriver/CapyRiver)** | Локальный ИИ для Android и ПК. Сборки доступны на [странице загрузок](https://github.com/capyriver/CapyRiver/releases). |
 | **[CapyChat](https://github.com/capyriver/CapyChat)** | Рабочее пространство для Windows: локальные модели, чаты, файлы, проекты и дополнительные MCP-инструменты. |
+| **[CapyLab](https://github.com/capyriver/CapyLab)** | Управление браузером для локальных моделей. |
 
 В работе стараюсь ясно показывать происхождение моделей, ограничения и требования к оборудованию, подтверждая выводы воспроизводимыми проверками и измерениями.
 
@@ -92,9 +87,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **快速开始:** Windows 本地聊天请看 [CapyChat](https://github.com/capyriver/CapyChat)。需要 CapyRiver 的 Windows 或 Android 安装文件，请看[发布页](https://github.com/capyriver/CapyRiver/releases)。
 
-**试试看:** 已有 MCP 客户端？通过 [CapyLab](https://github.com/capyriver/CapyLab#quick-start) 接入浏览器。先尝试打开 Python 官方文档之类的只读任务。
-
-**注意事项:** 比较成绩时请同时看硬件和运行配置。
+**试试看:** 通过 [CapyLab](https://github.com/capyriver/CapyLab#quick-start) 为本地模型接入浏览器。可以先尝试打开 Python 官方文档。
 
 我为日常设备开发实用的 AI 软件，关注本地模型推理、桌面与移动端工作流，以及清晰、可复现的性能和硬件需求评估。
 
@@ -104,6 +97,7 @@ I build practical AI software for the devices people already have. My work focus
 | --- | --- |
 | **[CapyRiver](https://github.com/capyriver/CapyRiver)** | 面向 Android 和 PC 的本地 AI。可在[下载页面](https://github.com/capyriver/CapyRiver/releases)获取版本。 |
 | **[CapyChat](https://github.com/capyriver/CapyChat)** | Windows AI 工作空间，整合本地模型、对话、文件、项目和可选 MCP 工具。 |
+| **[CapyLab](https://github.com/capyriver/CapyLab)** | 为本地模型提供浏览器自动化工具。 |
 
 我重视模型来源、硬件要求和限制的透明说明，并尽量用可复现的检查和实测数据支撑结论。
 
@@ -118,9 +112,7 @@ I build practical AI software for the devices people already have. My work focus
 
 **Жылдам бастау:** Windows-та жергілікті чат үшін [CapyChat](https://github.com/capyriver/CapyChat) жобасынан бастаңыз. CapyRiver-дің Windows не Android нұсқасын [шығарылымдар бетінен](https://github.com/capyriver/CapyRiver/releases) алыңыз.
 
-**Мысал:** MCP клиентіңіз болса, [CapyLab](https://github.com/capyriver/CapyLab#quick-start) арқылы браузерді қосыңыз. Алдымен Python ресми құжаттамасын ашуды сұрап көріңіз.
-
-**Ескеріңіз:** Өнімділікті салыстырғанда жабдық пен іске қосу параметрлерін ескеріңіз.
+**Мысал:** [CapyLab](https://github.com/capyriver/CapyLab#quick-start) арқылы жергілікті модельді браузерге қосыңыз. Алдымен Python ресми құжаттамасын ашуды сұрап көріңіз.
 
 Күнделікті қолданылатын құрылғыларға арналған пайдалы AI бағдарламаларын жасаймын. Негізгі бағытым — модельдерді құрылғыда іске қосу, компьютер мен мобильді құрылғыларға ыңғайлы құралдар әзірлеу және өнімділік пен жабдық талаптарын нақты өлшеу.
 
@@ -130,11 +122,6 @@ I build practical AI software for the devices people already have. My work focus
 | --- | --- |
 | **[CapyRiver](https://github.com/capyriver/CapyRiver)** | Android пен компьютерге арналған жергілікті AI. Нұсқаларды [жүктеу бетінен](https://github.com/capyriver/CapyRiver/releases) алуға болады. |
 | **[CapyChat](https://github.com/capyriver/CapyChat)** | Windows жүйесіне арналған AI жұмыс кеңістігі: жергілікті модельдер, чаттар, файлдар, жобалар және қосымша MCP құралдары. |
+| **[CapyLab](https://github.com/capyriver/CapyLab)** | Жергілікті модельдерге арналған браузерді автоматтандыру құралы. |
 
 Модельдердің қайдан алынғанын, шектеулерін және жабдық талаптарын ашық көрсетуге тырысамын. Қорытындыларды қайталанатын тексерулер мен нақты өлшемдерге сүйеніп жасаймын.
-
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9A4F31,55:211B19,100:0B0D10&height=100&section=footer&animation=fadeIn" alt="" width="100%" />
-</p>
